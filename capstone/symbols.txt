@@ -1,0 +1,14 @@
+Labels:
+MAIN_LOOP: 0
+KEY_PRESSED: 8
+INIT_BOX: 10
+ROW_LOOP: 20
+COL_LOOP: 32
+NEXT_ROW: 47
+
+Variables:
+color: 16
+row_addr: 17
+rows: 18
+ptr: 19
+cols: 20
